@@ -2,4 +2,4 @@
 
 **Projeto conceitual.** Status: planejado, site ainda não desenvolvido.
 
-Parte do [web-portfolio](https://github.com/__GITHUB_USER__/web-portfolio). Veja `planejamento.md`.
+Parte do [web-portfolio](https://github.com/HenriqueProgramadorBr/web-portfolio). Veja `planejamento.md`.
