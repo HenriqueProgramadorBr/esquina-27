@@ -1,0 +1,15 @@
+@font-face { font-family: "Big Shoulders"; src: url("../assets/fonts/big-shoulders-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("../assets/fonts/archivo-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --asfalto: #141517;
+  --asfalto-2: #232529;
+  --cal: #ECEBE6;
+  --amarelo: #F2C200;
+  --concreto: #A3A49F;
+  --azul: #2743B8;
+  --titulo: "Big Shoulders", "Arial Narrow", sans-serif;
+  --texto: "Archivo", system-ui, sans-serif;
+  --margem: clamp(1rem, 4vw, 3.5rem);
+  --respiro: clamp(3.5rem, 8vw, 7rem);
+}

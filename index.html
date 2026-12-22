@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esquina 27 | Barbearia (projeto conceitual)</title>
+  <meta name="description" content="Barbearia fictícia de bairro: serviços com duração e preço demonstrativos, equipe, horários e agendamento simulado. Projeto conceitual.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#141517">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Esquina 27, barbearia de bairro">
+  <meta property="og:description" content="Projeto conceitual: barbearia fictícia.">
+  <meta property="og:image" content="assets/img/og.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/big-shoulders-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <aside class="aviso" aria-label="Aviso">Projeto conceitual · a Esquina 27 não existe</aside>
+
+  <header class="topo">
+    <a class="placa" href="#inicio">Esquina <b>27</b></a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#sobre">A casa</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#equipe">Equipe</a></li>
+        <li><a href="#horarios">Horários</a></li>
+      </ul>
+    </nav>
+    <button class="botao agendar topo-agendar" type="button" data-agendar hidden>Agendar</button>
+  </header>
+
+  <main id="conteudo">
+    <section id="inicio" class="hero" aria-labelledby="t-hero">
+      <h1 id="t-hero"><span>Barbearia</span> <span>de esquina.</span> <span class="amarelo">Sem enrolação.</span></h1>
+      <div class="hero-base">
+        <figure class="hero-foto">
+          <img src="assets/img/fachada.svg" width="1600" height="900" fetchpriority="high" alt="Ilustração da fachada da Esquina 27, com duas cadeiras de barbeiro na vitrine e o poste listrado.">
+        </figure>
+        <div class="hero-lado">
+          <p class="estado" data-estado>Terça a sábado</p>
+          <p>Corte e barba com hora marcada. Você escolhe o serviço, vê o tempo e o valor antes de sentar.</p>
+          <p><a class="botao" href="#servicos">Montar meu serviço</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre secao" aria-labelledby="t-sobre">
+      <h2 id="t-sobre">O bairro senta aqui</h2>
+      <div>
+        <p class="grande">A Esquina 27 foi imaginada como a barbearia que todo quarteirão merece: porta aberta, conversa boa e relógio respeitado.</p>
+        <ul class="regras">
+          <li><h3>Hora marcada</h3><p>Cada serviço tem sua duração. A agenda segue o relógio.</p></li>
+          <li><h3>Preço na parede</h3><p>O valor aparece antes, sem surpresa no caixa.</p></li>
+          <li><h3>Acabamento</h3><p>Pezinho, toalha quente e espelho por trás antes de levantar.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="servicos" class="servicos secao" aria-labelledby="t-servicos">
+      <h2 id="t-servicos">Serviços</h2>
+      <p class="nota">Valores e durações demonstrativos. Marque o que quiser para somar.</p>
+      <div class="letreiro">
+        <fieldset class="lista">
+          <legend class="oculto">Escolha os serviços</legend>
+          <label class="item"><input type="checkbox" value="Corte" data-min="45" data-preco="55"><span class="nome">Corte</span><span class="dur">45 min</span><span class="preco">R$ 55</span></label>
+          <label class="item"><input type="checkbox" value="Barba com toalha quente" data-min="30" data-preco="40"><span class="nome">Barba com toalha quente</span><span class="dur">30 min</span><span class="preco">R$ 40</span></label>
+          <label class="item"><input type="checkbox" value="Máquina simples" data-min="30" data-preco="40"><span class="nome">Máquina simples</span><span class="dur">30 min</span><span class="preco">R$ 40</span></label>
+          <label class="item"><input type="checkbox" value="Sobrancelha" data-min="15" data-preco="20"><span class="nome">Sobrancelha</span><span class="dur">15 min</span><span class="preco">R$ 20</span></label>
+          <label class="item"><input type="checkbox" value="Pezinho" data-min="15" data-preco="18"><span class="nome">Pezinho</span><span class="dur">15 min</span><span class="preco">R$ 18</span></label>
+          <label class="item"><input type="checkbox" value="Pigmentação" data-min="30" data-preco="45"><span class="nome">Pigmentação</span><span class="dur">30 min</span><span class="preco">R$ 45</span></label>
+        </fieldset>
+        <div class="resumo">
+          <p class="resumo-titulo">Sua cadeira</p>
+          <p class="total" role="status" data-total>Nenhum serviço marcado</p>
+          <button class="botao escuro" type="button" data-agendar hidden>Escolher horário</button>
+          <noscript><p>A soma e o agendamento demonstrativo precisam de JavaScript.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="galeria secao" aria-labelledby="t-galeria">
+      <div class="galeria-topo">
+        <h2 id="t-galeria">Ferramentas da casa</h2>
+        <div class="setas" hidden>
+          <button type="button" data-rolar="-1" aria-label="Imagem anterior">←</button>
+          <button type="button" data-rolar="1" aria-label="Próxima imagem">→</button>
+        </div>
+      </div>
+      <ul class="trilho" tabindex="0" aria-label="Galeria ilustrada, role para os lados">
+        <li><figure><img src="assets/img/tesoura.svg" width="800" height="750" loading="lazy" alt="Tesoura de barbeiro."><figcaption>Tesoura</figcaption></figure></li>
+        <li><figure><img src="assets/img/maquina.svg" width="800" height="750" loading="lazy" alt="Máquina de corte."><figcaption>Máquina</figcaption></figure></li>
+        <li><figure><img src="assets/img/navalha.svg" width="800" height="750" loading="lazy" alt="Navalha aberta."><figcaption>Navalha</figcaption></figure></li>
+        <li><figure><img src="assets/img/cadeira.svg" width="800" height="750" loading="lazy" alt="Cadeira de barbeiro."><figcaption>Cadeira</figcaption></figure></li>
+        <li><figure><img src="assets/img/pente.svg" width="800" height="750" loading="lazy" alt="Pente."><figcaption>Pente</figcaption></figure></li>
+        <li><figure><img src="assets/img/poste.svg" width="800" height="750" loading="lazy" alt="Poste listrado de barbearia."><figcaption>O poste</figcaption></figure></li>
+      </ul>
+    </section>
+
+    <section id="equipe" class="equipe secao" aria-labelledby="t-equipe">
+      <h2 id="t-equipe">Quem atende</h2>
+      <p class="nota">Equipe fictícia, retratos ilustrados.</p>
+      <ul class="faixas">
+        <li><img src="assets/img/equipe-davi.svg" width="600" height="900" loading="lazy" alt="Retrato ilustrado de Davi, de topete e barba."><h3>Davi</h3><p>Tesoura e cortes longos</p></li>
+        <li><img src="assets/img/equipe-rui.svg" width="600" height="900" loading="lazy" alt="Retrato ilustrado de Rui, de cabelo curto e barba."><h3>Rui</h3><p>Barba e navalha</p></li>
+        <li><img src="assets/img/equipe-nina.svg" width="600" height="900" loading="lazy" alt="Retrato ilustrado de Nina, de cabelo cacheado."><h3>Nina</h3><p>Degradê e pigmentação</p></li>
+      </ul>
+    </section>
+
+    <section id="horarios" class="horarios secao" aria-labelledby="t-horarios">
+      <h2 id="t-horarios">Horários</h2>
+      <table>
+        <caption>Horários demonstrativos. Endereço fictício: Rua das Esquinas, 27, Cidade Fictícia.</caption>
+        <thead class="oculto"><tr><th scope="col">Dia</th><th scope="col">Atendimento</th></tr></thead>
+        <tbody>
+          <tr data-dia="0"><th scope="row">Domingo</th><td>Fechado</td></tr>
+          <tr data-dia="1"><th scope="row">Segunda</th><td>Fechado</td></tr>
+          <tr data-dia="2"><th scope="row">Terça</th><td>10h às 20h</td></tr>
+          <tr data-dia="3"><th scope="row">Quarta</th><td>10h às 20h</td></tr>
+          <tr data-dia="4"><th scope="row">Quinta</th><td>10h às 20h</td></tr>
+          <tr data-dia="5"><th scope="row">Sexta</th><td>10h às 20h</td></tr>
+          <tr data-dia="6"><th scope="row">Sábado</th><td>9h às 18h</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="placa">Esquina <b>27</b></p>
+    <p>Projeto conceitual de portfólio. Negócio, equipe, endereço, preços e horários são fictícios. Ilustrações originais.</p>
+    <p><a href="#inicio">Voltar ao topo</a></p>
+  </footer>
+
+  <button class="botao barra-agendar" type="button" data-agendar hidden>Agendar horário</button>
+
+  <dialog class="agenda" aria-labelledby="t-agenda">
+    <button type="button" class="fechar" data-fechar>Fechar</button>
+    <h2 id="t-agenda">Agendar</h2>
+    <p class="demo">Demonstração: nada é enviado e nenhum horário é reservado.</p>
+    <p data-escolhidos></p>
+    <form novalidate>
+      <label for="nome">Seu nome</label>
+      <input id="nome" name="nome" autocomplete="given-name" aria-describedby="e-nome" required>
+      <p class="erro" id="e-nome"></p>
+      <label for="profissional">Profissional</label>
+      <select id="profissional" name="profissional"><option>Sem preferência</option><option>Davi</option><option>Rui</option><option>Nina</option></select>
+      <label for="data">Dia</label>
+      <input id="data" name="data" type="date" aria-describedby="e-data" required>
+      <p class="erro" id="e-data"></p>
+      <label for="hora">Horário</label>
+      <select id="hora" name="hora" aria-describedby="e-hora" required><option value="">Escolha o dia primeiro</option></select>
+      <p class="erro" id="e-hora"></p>
+      <button class="botao" type="submit">Simular agendamento</button>
+      <p class="confirmacao" role="status"></p>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,20 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; color-scheme: dark; }
+body { margin: 0; background: var(--asfalto); color: var(--cal); font: 1.0625rem/1.55 var(--texto); }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: var(--titulo); font-weight: 900; text-transform: uppercase; line-height: .92; margin: 0 0 1rem; }
+h2 { font-size: clamp(3rem, 8vw, 6.5rem); }
+h3 { font-size: 2rem; }
+p { margin: 0 0 1rem; }
+figure { margin: 0; }
+ul { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 3px; }
+section[id] { scroll-margin-top: 4.5rem; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
